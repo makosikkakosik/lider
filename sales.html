@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales - Lider | AC Sales</title>
+    <meta name="description" content="Wide selection of high-quality air conditioners for residential and commercial use. We offer the best brands with competitive pricing and expert installation support.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-snowflake"></i>
+                    <span data-translate="header.logo">Lider</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" data-translate="nav.home">Home</a></li>
+                    <li><a href="services.html" data-translate="nav.services">Services</a></li>
+                    <li><a href="repair.html" data-translate="nav.repair">Repair</a></li>
+                    <li><a href="sales.html" class="active" data-translate="nav.sales">Sales</a></li>
+                    <li><a href="about.html" data-translate="nav.about">About</a></li>
+                    <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+                </ul>
+                <div class="nav-contact">
+                    <a href="tel:+77750692588" class="phone-btn">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="header.phone">(123) 456-7890</span>
+                    </a>
+                </div>
+                <div class="language-switcher">
+                    <div class="lang-selector">
+                        <button class="lang-trigger" id="langTrigger" aria-haspopup="true" aria-expanded="false">
+                            <i class="fas fa-globe"></i>
+                            <span class="current-lang">RU</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="lang-dropdown" id="langDropdown">
+                            <div class="lang-option" data-lang="en">
+                                <span class="lang-flag">🇺🇸</span>
+                                <span class="lang-name">English</span>
+                                <span class="lang-code">EN</span>
+                            </div>
+                            <div class="lang-option" data-lang="ru">
+                                <span class="lang-flag">🇷🇺</span>
+                                <span class="lang-name">Русский</span>
+                                <span class="lang-code">RU</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mobile-phone-btn">
+                    <a href="tel:+77750692588" class="phone-btn-mobile">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="services.sales.full.title">AC Sales</h1>
+            <p data-translate="services.sales.full.desc">Wide selection of high-quality air conditioners for residential and commercial use. We offer the best brands with competitive pricing and expert installation support.</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="sales.products.title">Our Air Conditioners</h2>
+                <p data-translate="sales.products.subtitle">Wide selection of high-quality air conditioners for home and office</p>
+            </div>
+            <div class="products-grid" style="margin-top: 50px;">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 data-translate="sales.product.residential.title">Residential Air Conditioners</h3>
+                    <p data-translate="sales.product.residential.desc">Split systems for apartments and private homes. Energy-efficient models with modern cooling and heating technologies.</p>
+                    <ul style="list-style: none; padding: 0; margin: 20px 0; text-align: left;">
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.residential.power">Power: 2-5 kW</span></li>
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.residential.area">Area: up to 50 m²</span></li>
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.residential.feature">Inverter technology</span></li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: auto;" data-translate="sales.product.button">Get Price</a>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 data-translate="sales.product.commercial.title">Commercial Air Conditioners</h3>
+                    <p data-translate="sales.product.commercial.desc">Multi-split systems and cassette air conditioners for offices, shops and commercial premises.</p>
+                    <ul style="list-style: none; padding: 0; margin: 20px 0; text-align: left;">
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.commercial.power">Power: 5-15 kW</span></li>
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.commercial.area">Area: up to 150 m²</span></li>
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.commercial.feature">Multiple indoor units</span></li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: auto;" data-translate="sales.product.button">Get Price</a>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 data-translate="sales.product.industrial.title">Industrial Air Conditioners</h3>
+                    <p data-translate="sales.product.industrial.desc">Powerful air conditioning systems for production facilities, warehouses and large facilities.</p>
+                    <ul style="list-style: none; padding: 0; margin: 20px 0; text-align: left;">
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.industrial.power">Power: 15-50 kW</span></li>
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.industrial.area">Area: from 150 m²</span></li>
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.industrial.feature">High performance</span></li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: auto;" data-translate="sales.product.button">Get Price</a>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3 data-translate="sales.product.chiller.title">Chillers and VRV Systems</h3>
+                    <p data-translate="sales.product.chiller.desc">Centralized air conditioning systems for large buildings, shopping centers and industrial facilities.</p>
+                    <ul style="list-style: none; padding: 0; margin: 20px 0; text-align: left;">
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.chiller.power">Power: from 50 kW</span></li>
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.chiller.feature1">Centralized control</span></li>
+                        <li style="padding: 8px 0;"><i class="fas fa-check" style="color: #0066cc; margin-right: 10px;"></i><span data-translate="sales.product.chiller.feature2">Maximum efficiency</span></li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: auto;" data-translate="sales.product.button">Get Price</a>
+                </div>
+            </div>
+
+            <div class="products-cta" style="margin-top: 50px; text-align: center;">
+                <a href="tel:+77750692588" class="btn btn-secondary">
+                    <i class="fas fa-phone"></i>
+                    <span data-translate="services.sales.cta.call">Call Now</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-snowflake"></i>
+                        <span data-translate="footer.logo">Lider</span>
+                    </div>
+                    <p data-translate="footer.about.desc">Professional repair and sales of air conditioners and chiller systems. Quality service and reliable solutions for all your cooling needs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer.services">Services</h4>
+                    <ul>
+                        <li><a href="repair.html" data-translate="footer.services.repair">AC Repair</a></li>
+                        <li><a href="sales.html" data-translate="footer.services.sales">AC Sales</a></li>
+                        <li><a href="services.html#chiller" data-translate="footer.services.chiller">Chiller Systems</a></li>
+                        <li><a href="services.html#consultation" data-translate="footer.services.consultation">Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer.company">Company</h4>
+                    <ul>
+                        <li><a href="about.html" data-translate="footer.company.about">About Us</a></li>
+                        <li><a href="contact.html" data-translate="footer.company.contact">Contact</a></li>
+                        <li><a href="services.html" data-translate="footer.company.careers">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer.contact">Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> <span data-translate="footer.contact.phone">(123) 456-7890</span></p>
+                        <p><i class="fas fa-envelope"></i> <span data-translate="footer.contact.email">info@lider.com</span></p>
+                        <p><i class="fas fa-map-marker-alt"></i> <span data-translate="footer.contact.address">123 HVAC Street, City, State 12345</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footer.copyright">&copy; 2024 Lider. All rights reserved. | Licensed & Insured</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Action Buttons -->
+    <div class="fixed-action-buttons">
+        <a href="tel:+77750692588" class="fixed-btn fixed-btn-call" title="Call Us">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/77750692588" class="fixed-btn fixed-btn-whatsapp" target="_blank" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
